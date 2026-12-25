@@ -1,0 +1,17 @@
+{
+  "name": "plaindo-obsidian",
+  "version": "0.1.4",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs .",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@plaindo/gtdtxt-core": "https://github.com/herenowgr/PlainDo-core/releases/download/v0.1.10/plaindo-gtdtxt-core-0.1.10.tgz"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
