@@ -1,0 +1,136 @@
+.theme-light {
+  --gtdtxt-danger: #a8262b;
+}
+
+.theme-dark {
+  --gtdtxt-danger: #ff9a9e;
+}
+
+.gtdtxt-editor .cm-editor {
+  min-height: 100%;
+}
+
+.gtdtxt-editor .cm-scroller {
+  font-family: var(--font-monospace);
+}
+
+.gtdtxt-editor .cm-content {
+  padding-block: 0.75rem;
+}
+
+.gtdtxt-editor .cm-gutters {
+  background-color: var(--background-primary);
+  border-color: var(--background-modifier-border);
+  color: var(--text-muted);
+}
+
+.gtdtxt-editor .cm-editor .cm-selectionLayer .cm-selectionBackground {
+  background-color: var(--text-selection, var(--background-modifier-hover)) !important;
+}
+
+.gtdtxt-priority { color: var(--gtdtxt-priority); }
+.gtdtxt-project { color: var(--gtdtxt-project); }
+.gtdtxt-context { color: var(--gtdtxt-context); }
+.gtdtxt-due { color: var(--gtdtxt-due); }
+.gtdtxt-metadata { color: var(--gtdtxt-metadata); }
+.gtdtxt-link { color: var(--gtdtxt-link); }
+.gtdtxt-horizon2 { color: var(--gtdtxt-horizon2); }
+.gtdtxt-horizon3 { color: var(--gtdtxt-horizon3); }
+.gtdtxt-horizon4 { color: var(--gtdtxt-horizon4); }
+.gtdtxt-horizon5 { color: var(--gtdtxt-horizon5); }
+
+.gtdtxt-prerequisite { color: var(--gtdtxt-link); }
+
+.gtdtxt-editor [data-gtdtxt-link],
+.gtdtxt-editor [data-gtdtxt-prerequisite],
+.gtdtxt-editor [data-gtdtxt-project] {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.gtdtxt-editor .gtdtxt-invalid {
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: var(--gtdtxt-danger);
+  text-underline-offset: 0.22em;
+}
+
+/* CodeMirror wraps hover tooltips; syntax diagnostics are the only ones in this editor. */
+.gtdtxt-editor .cm-tooltip.cm-tooltip-hover {
+  padding: var(--size-4-2);
+  background-color: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow-s);
+}
+
+.gtdtxt-editor .gtdtxt-diagnostic {
+  inline-size: max-content;
+  max-inline-size: min(24rem, calc(100vw - 3rem));
+  padding-inline-start: var(--size-4-2);
+  border-inline-start: 2px solid var(--gtdtxt-danger);
+  color: var(--text-normal);
+  font-family: var(--font-interface);
+  font-size: var(--font-ui-small);
+  line-height: var(--line-height-tight);
+}
+
+.gtdtxt-editor .cm-tooltip-autocomplete {
+  background-color: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.gtdtxt-editor .gtdtxt-project .cm-completionLabel { color: var(--gtdtxt-project); }
+.gtdtxt-editor .gtdtxt-context .cm-completionLabel { color: var(--gtdtxt-context); }
+
+.gtdtxt-editor .cm-tooltip-autocomplete li[aria-selected] {
+  background-color: var(--background-modifier-hover);
+  outline: 1px solid var(--text-muted);
+  outline-offset: -1px;
+}
+
+.gtdtxt-rename-field {
+  display: grid;
+  gap: var(--size-4-1);
+  margin-block-end: var(--size-4-3);
+}
+
+.gtdtxt-rename-preview {
+  max-block-size: min(45vh, 23rem);
+  overflow: auto;
+  border-block: 1px solid var(--background-modifier-border);
+}
+
+.gtdtxt-rename-preview:empty {
+  border: 0;
+}
+
+.gtdtxt-rename-preview details {
+  padding: var(--size-4-2) var(--size-4-1);
+}
+
+.gtdtxt-rename-preview summary {
+  user-select: none;
+  cursor: pointer;
+  font-weight: var(--font-semibold);
+}
+
+.gtdtxt-rename-change {
+  display: grid;
+  gap: var(--size-4-1);
+  margin-block: var(--size-4-2);
+}
+
+.gtdtxt-rename-line,
+.gtdtxt-rename-before {
+  color: var(--text-muted);
+}
+
+.gtdtxt-rename-before,
+.gtdtxt-rename-after {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.gtdtxt-rename-preview[data-kind="project"] .gtdtxt-rename-after { color: var(--gtdtxt-project); }
+.gtdtxt-rename-preview[data-kind="context"] .gtdtxt-rename-after { color: var(--gtdtxt-context); }
