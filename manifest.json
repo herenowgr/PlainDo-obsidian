@@ -1,7 +1,7 @@
 {
   "id": "plaindo",
   "name": "GTD-txt",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "minAppVersion": "1.8.0",
   "description": "Edit GTD.txt lists with highlighting, tag completion, syntax checks, and links to projects and prerequisites.",
   "author": "PlainDo",
